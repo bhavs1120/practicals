@@ -1,0 +1,65 @@
+javascript.html
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+
+    <h2>Simple Calculator</h2>
+
+    <input type="number" id="n1" placeholder="Enter first number">
+    <br><br>
+
+    <input type="number" id="n2" placeholder="Enter second number">
+    <br><br>
+
+    <button onclick="add()">Addition</button>
+    <button onclick="sub()">Subtraction</button>
+    <button onclick="mul()">Multiplication</button>
+    <button onclick="div()">Division</button>
+
+    <h3 id="result">Result:</h3>
+
+    <script>
+        function add() {
+            var a = Number(document.getElementById("n1").value);
+            var b = Number(document.getElementById("n2").value);
+            var c = a + b;
+            document.getElementById("result").innerHTML = "Result: " + c;
+        }
+
+        function sub() {
+            var a = Number(document.getElementById("n1").value);
+            var b = Number(document.getElementById("n2").value);
+            var c = a - b;
+            document.getElementById("result").innerHTML = "Result: " + c;
+        }
+
+        function mul() {
+            var a = Number(document.getElementById("n1").value);
+            var b = Number(document.getElementById("n2").value);
+            var c = a * b;
+            document.getElementById("result").innerHTML = "Result: " + c;
+        }
+
+        function div() {
+            var a = Number(document.getElementById("n1").value);
+            var b = Number(document.getElementById("n2").value);
+
+            if (b == 0) {
+                document.getElementById("result").innerHTML = "Cannot divide by zero";
+            } else {
+                var c = a / b;
+                document.getElementById("result").innerHTML = "Result: " + c;
+            }
+        }
+    </script>
+
+</body>
+</html>
+```
+
+Displaying javascript.html.

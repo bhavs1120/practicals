@@ -1,0 +1,74 @@
+university.html
+
+!DOCTYPE html
+html
+head
+    titleMy University Admissiontitle
+    style
+        body {
+            background-color #eaf2f8;
+            text-align center;
+            font-family Arial;
+            margin-top 100px;
+        }
+
+        .box {
+            background-color white;
+            width 350px;
+            margin auto;
+            padding 25px;
+            border-radius 10px;
+        }
+
+        input, button {
+            padding 8px;
+            margin 10px;
+        }
+
+        button {
+            background-color #2874a6;
+            color white;
+            border none;
+            cursor pointer;
+        }
+    style
+head
+body
+
+    div class=box
+        h2Welcome to ABC Universityh2
+        pLet's check your admission eligibility!p
+
+        labelEnter your agelabelbr
+        input type=number id=age placeholder=Your age
+        br
+
+        button onclick=checkAdmission()Check Eligibilitybutton
+
+        p id=resultp
+    div
+
+    script
+        function checkAdmission() {
+            var age = document.getElementById(age).value;
+            var result = document.getElementById(result);
+
+            if (age == ) {
+                result.innerHTML = Please enter your age first.;
+            }
+            else if (age  0) {
+                result.innerHTML = Please enter a valid age.;
+            }
+            else if (age  17) {
+                result.innerHTML = Oops! You need to wait a little longer.;
+            }
+            else {
+                result.innerHTML = Great! You can apply for university admission.;
+            }
+        }
+    script
+
+body
+html
+
+Displaying university.html.
